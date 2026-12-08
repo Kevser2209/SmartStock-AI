@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  Yapay zeka destekli satış tahmini ve akıllı stok yönetim sistemi.
+  AI-supported sales forecasting and intelligent inventory management.
 </p>
 
 <p align="center">
@@ -18,128 +18,128 @@
 
 ---
 
-## 📌 Proje Hakkında
+## 📌 About the Project
 
-SmartStock AI, geçmiş satış verilerini analiz ederek gelecek haftanın satış miktarını tahmin eden ve işletmelerin stok planlama süreçlerini destekleyen bir karar destek uygulamasıdır.
+SmartStock AI is a decision-support application that forecasts next-week sales from historical sales data and supports inventory planning.
 
-Proje, TNC Python ve Yapay Zeka eğitimi kapsamında uçtan uca bir veri analizi ve makine öğrenmesi uygulaması olarak geliştirilmiştir.
+The project was developed as an end-to-end data analysis and machine learning application within the TNC Python and Artificial Intelligence training program.
 
-Temel amaç, geçmiş satış hareketlerinden yararlanarak stok yetersizliği ve gereksiz stok birikimi risklerini azaltmaya yönelik sipariş önerileri oluşturmaktır.
+Its purpose is to recommend order quantities that reduce the risk of stockouts and excess inventory, based on past sales movements.
 
 ---
 
-## 🖥️ Uygulama Arayüzü
+## 🖥️ Application Interface
 
-Streamlit ile geliştirilen modern ve interaktif stok yönetim paneli, satış tahminlerini ve stok planlama sonuçlarını kullanıcıya sunmaktadır.
+The Streamlit dashboard presents sales forecasts and inventory planning results in an interactive interface.
 
-### Ana Kontrol Paneli
+### Main Dashboard
 
-Satış tahminleri, mevcut stok bilgisi ve önerilen sipariş miktarı.
+Sales forecasts, current stock, and the recommended order quantity.
 
 <p align="center">
   <img src="screenshots/dashboard.png" alt="SmartStock AI Dashboard" width="100%">
 </p>
 
-### Haftalık Satış ve Trend Analizi
+### Weekly Sales and Trend Analysis
 
 <table>
   <tr>
-    <th width="50%">Haftalık Satış Analizi</th>
-    <th width="50%">Satış Trend Analizi</th>
+    <th width="50%">Weekly Sales Analysis</th>
+    <th width="50%">Sales Trend Analysis</th>
   </tr>
   <tr>
     <td>
-      <img src="screenshots/sales_analysis.png" alt="Sütun Grafiği" width="100%">
+      <img src="screenshots/sales_analysis.png" alt="Bar Chart" width="100%">
     </td>
     <td>
-      <img src="screenshots/trend_analysis.png" alt="Trend Grafiği" width="100%">
+      <img src="screenshots/trend_analysis.png" alt="Trend Chart" width="100%">
     </td>
   </tr>
   <tr>
-    <td>Geçmiş haftalara ait satış miktarlarının sütun grafik ile gösterimi.</td>
-    <td>Haftalık satış miktarları ve 4 haftalık hareketli ortalamanın karşılaştırılması.</td>
+    <td>Bar chart of sales quantities from previous weeks.</td>
+    <td>Comparison of weekly sales quantities and the 4-week moving average.</td>
   </tr>
 </table>
 
-### Stok Planlama Özeti
+### Inventory Planning Summary
 
-Beklenen satış, mevcut stok, güvenlik stoku, hedef stok ve önerilen sipariş miktarının hesaplanması.
+Calculation of expected sales, current stock, safety stock, target stock, and the recommended order quantity.
 
 <p align="center">
-  <img src="screenshots/stock_planning.png" alt="Stok Planlama Özeti" width="100%">
+  <img src="screenshots/stock_planning.png" alt="Inventory Planning Summary" width="100%">
 </p>
 
-### Dashboard Özellikleri
+### Dashboard Features
 
-- Random Forest satış tahmini
-- Hareketli ortalama satış tahmini
-- Mevcut stok bilgisi
-- Dinamik güvenlik stoku oranı
-- Otomatik sipariş önerisi
-- İnteraktif çizgi, sütun ve trend grafikleri
-- Satış istatistikleri
-- Stok planlama özeti
-- Stok yeterlilik uyarıları
-
----
-
-## 🎯 Projenin Amaçları
-
-- Gerçek satış verilerinin analiz edilmesi
-- Haftalık ürün talebinin tahmin edilmesi
-- Makine öğrenmesi modellerinin uygulanması
-- Tahmin yöntemlerinin performans karşılaştırması
-- Güvenlik stoku hesaplanması
-- Optimum stok seviyesine yönelik öneriler oluşturulması
-- Kullanıcı dostu bir karar destek paneli geliştirilmesi
-
-## ✨ Temel Özellikler
-
-| Özellik | Açıklama |
-|---|---|
-| Veri Ön İşleme | Satış verilerinin temizlenmesi ve hazırlanması |
-| Keşifsel Veri Analizi | Satış hareketlerinin ve istatistiklerin incelenmesi |
-| Uç Değer Analizi | IQR yöntemi ile olağan dışı satışların tespit edilmesi |
-| Feature Engineering | Geçmiş satışlardan model özelliklerinin oluşturulması |
-| Makine Öğrenmesi | Random Forest ile haftalık satış tahmini |
-| Hareketli Ortalama | Geçmiş dört haftaya dayalı satış tahmini |
-| Model Karşılaştırması | MAE, RMSE ve R² metrikleri ile değerlendirme |
-| Stok Planlama | Güvenlik stoku ve hedef stok hesaplama |
-| Sipariş Önerisi | İhtiyaç duyulan sipariş miktarının hesaplanması |
-| Veri Görselleştirme | İnteraktif satış grafikleri |
-| Dashboard | Modern Streamlit kullanıcı arayüzü |
+- Random Forest sales forecast
+- Moving-average sales forecast
+- Current stock
+- Adjustable safety-stock rate
+- Automatic order recommendation
+- Interactive line, bar, and trend charts
+- Sales statistics
+- Inventory planning summary
+- Stock sufficiency warnings
 
 ---
 
-## 🛠️ Kullanılan Teknolojiler
+## 🎯 Project Objectives
 
-| Teknoloji | Kullanım Amacı |
+- Analyze real sales data
+- Forecast weekly product demand
+- Apply machine learning models
+- Compare the performance of forecasting methods
+- Calculate safety stock
+- Produce recommendations toward a target stock level
+- Provide a decision-support dashboard
+
+## ✨ Key Features
+
+| Feature | Description |
 |---|---|
-| Python | Uygulama geliştirme |
-| Pandas | Veri işleme ve analiz |
-| NumPy | Sayısal hesaplamalar |
-| Scikit-learn | Makine öğrenmesi |
-| Random Forest | Satış tahmini |
-| Streamlit | Kullanıcı arayüzü |
-| Plotly | İnteraktif veri görselleştirme |
-| Joblib | Model kaydetme ve yükleme |
-| OpenPyXL | Excel dosyalarını okuma |
-| Jupyter Notebook | Veri analizi çalışmaları |
+| Data Preprocessing | Cleaning and preparation of sales data |
+| Exploratory Data Analysis | Review of sales movements and statistics |
+| Outlier Analysis | Detection of unusual sales with the IQR method |
+| Feature Engineering | Creation of model features from past sales |
+| Machine Learning | Weekly sales forecasting with Random Forest |
+| Moving Average | Sales forecast based on the previous four weeks |
+| Model Comparison | Evaluation with MAE, RMSE, and R² |
+| Inventory Planning | Calculation of safety stock and target stock |
+| Order Recommendation | Calculation of the required order quantity |
+| Data Visualization | Interactive sales charts |
+| Dashboard | Streamlit user interface |
 
 ---
 
-## 📊 Veri Seti
+## 🛠️ Technologies
 
-Projede UCI Machine Learning Repository tarafından sunulan Online Retail II veri seti kullanılmıştır.
-
-| Veri Seti Bilgisi | Açıklama |
+| Technology | Purpose |
 |---|---|
-| Veri seti | Online Retail II |
-| Kaynak | UCI Machine Learning Repository |
-| Dönem | 2009–2011 |
-| Veri türü | Gerçek perakende işlem kayıtları |
-| Analiz edilen ürün kodu | 84987 |
-| Tahmin sıklığı | Haftalık |
+| Python | Application development |
+| Pandas | Data processing and analysis |
+| NumPy | Numerical computation |
+| Scikit-learn | Machine learning |
+| Random Forest | Sales forecasting |
+| Streamlit | User interface |
+| Plotly | Interactive data visualization |
+| Joblib | Model saving and loading |
+| OpenPyXL | Reading Excel files |
+| Jupyter Notebook | Data analysis work |
+
+---
+
+## 📊 Dataset
+
+The project uses the Online Retail II dataset published by the UCI Machine Learning Repository.
+
+| Dataset Detail | Description |
+|---|---|
+| Dataset | Online Retail II |
+| Source | UCI Machine Learning Repository |
+| Period | 2009–2011 |
+| Data type | Real retail transaction records |
+| Product code analyzed | 84987 |
+| Forecast frequency | Weekly |
 
 ### License and Citation
 
@@ -157,165 +157,165 @@ Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. ht
 
 This license applies to the Online Retail II dataset. It is not a license for the SmartStock AI source code.
 
-Ham `data/online_retail_II.xlsx` dosyası bu repository içinde yer almaz. Paylaşılan `data/smartstock_model_data.csv` ve `data/smartstock_latest_week.csv` dosyaları, ürün kodu 84987 için filtreleme, haftalık toplulaştırma ve feature engineering sonrasında üretilmiştir. Temizlik adımları aşağıda, özellik tanımları Feature Engineering bölümündedir.
+The raw `data/online_retail_II.xlsx` file is not included in this repository. The published `data/smartstock_model_data.csv` and `data/smartstock_latest_week.csv` files were produced for product code 84987 after filtering, weekly aggregation, and feature engineering. The cleaning steps are listed below, and the feature definitions are in the Feature Engineering section.
 
-### Veri Temizleme
+### Data Cleaning
 
-Model geliştirme öncesinde aşağıdaki işlemler uygulanmıştır:
+The following steps were applied before model development:
 
-- Eksik değerlerin incelenmesi
-- Negatif ve sıfır miktarlı kayıtların filtrelenmesi
-- Negatif ve sıfır fiyatlı kayıtların filtrelenmesi
-- İptal edilen faturaların çıkarılması
-- Ürün kodlarının standartlaştırılması
-- Tarih bilgilerinin düzenlenmesi
-- Satışların haftalık olarak gruplandırılması
-- Uç değerlerin tespit edilmesi
+- Inspection of missing values
+- Filtering of records with negative or zero quantity
+- Filtering of records with negative or zero price
+- Removal of cancelled invoices
+- Standardization of product codes
+- Preparation of date fields
+- Aggregation of sales by week
+- Detection of outliers
 
-Tespit edilen yüksek satış değerleri, gerçek talep hareketlerini temsil edebileceği için otomatik olarak veri setinden çıkarılmamıştır.
+Detected high sales values were not removed automatically, because they may represent real demand movements.
 
 ---
 
-## 🔍 Haftalık Satış Analizi
+## 🔍 Weekly Sales Analysis
 
-Model verisindeki haftalar ve son tamamlanan hafta üzerinden elde edilen istatistikler:
+Statistics computed from the weeks in the model dataset and the latest completed week:
 
-| İstatistik | Değer |
+| Statistic | Value |
 |---|---:|
-| İncelenen hafta | 101 |
-| Toplam satış | 7.915 adet |
-| Haftalık ortalama | 78,37 adet |
-| Medyan satış | 50 adet |
-| Standart sapma | 80,26 |
-| En düşük haftalık satış | 0 adet |
-| En yüksek haftalık satış | 493 adet |
-| Sıfır satış yapılan hafta | 2 |
-| Tespit edilen uç değer | 10 |
+| Weeks reviewed | 101 |
+| Total sales | 7,915 units |
+| Weekly average | 78.37 units |
+| Median sales | 50 units |
+| Standard deviation | 80.26 |
+| Lowest weekly sales | 0 units |
+| Highest weekly sales | 493 units |
+| Weeks with zero sales | 2 |
+| Outliers detected | 10 |
 
-Satış miktarlarındaki yüksek değişkenlik, talep tahminini zorlaştıran temel faktörlerden biridir.
+High variability in sales quantities is a primary factor that makes demand forecasting difficult.
 
 ---
 
-## 🧠 Makine Öğrenmesi
+## 🧠 Machine Learning
 
 ### Random Forest Regressor
 
-Random Forest algoritması, geçmiş haftaların satış miktarlarından yararlanarak bir sonraki haftanın satış miktarını tahmin etmek amacıyla kullanılmıştır.
+Random Forest is used to forecast the next week's sales quantity from the sales quantities of previous weeks.
 
 ### Feature Engineering
 
-| Özellik | Açıklama |
+| Feature | Description |
 |---|---|
-| `lag_1` | Tahminden önceki son haftanın satışı |
-| `lag_2` | İki hafta önceki satış |
-| `lag_4` | Dört hafta önceki satış |
-| `rolling_mean_4` | Son dört haftanın satış ortalaması |
-| `target_next_week` | Tahmin edilecek haftanın satışı |
+| `lag_1` | Sales in the most recent week before the forecast |
+| `lag_2` | Sales two weeks earlier |
+| `lag_4` | Sales four weeks earlier |
+| `rolling_mean_4` | Average sales over the last four weeks |
+| `target_next_week` | Sales in the week to be forecast |
 
-Model eğitiminde hedef değişken olarak `target_next_week` kullanılmıştır.
+`target_next_week` is the target variable used to train the model.
 
-### Eğitim ve Test Ayrımı
+### Training and Test Split
 
-Veriler zaman serisi yapısına uygun olarak kronolojik biçimde ayrılmıştır.
+The records were split in chronological order, consistent with the time-series structure.
 
-| Veri Grubu | Hafta Sayısı | Oran |
+| Data Group | Number of Weeks | Share |
 |---|---:|---:|
-| Toplam model kaydı | 100 | %100 |
-| Eğitim verisi | 80 | %80 |
-| Test verisi | 20 | %20 |
+| Total model records | 100 | 100% |
+| Training data | 80 | 80% |
+| Test data | 20 | 20% |
 
-Veriler rastgele karıştırılmamıştır.
+The records were not shuffled.
 
 ---
 
-## 📈 Model Performansı
+## 📈 Model Performance
 
 | Model | MAE | RMSE | R² |
 |---|---:|---:|---:|
-| 4 Haftalık Hareketli Ortalama | **34,01** | 55,06 | -0,038 |
-| Random Forest Regressor | 36,76 | **52,49** | **0,056** |
+| 4-Week Moving Average | **34.01** | 55.06 | -0.038 |
+| Random Forest Regressor | 36.76 | **52.49** | **0.056** |
 
-### Performans Metrikleri
+### Performance Metrics
 
-| Metrik | Açıklama |
+| Metric | Description |
 |---|---|
-| MAE | Ortalama mutlak tahmin hatası |
-| RMSE | Hata kareleri ortalamasının karekökü |
-| R² | Modelin verideki değişkenliği açıklama düzeyi |
+| MAE | Mean absolute forecast error |
+| RMSE | Square root of the mean squared error |
+| R² | Share of variance in the data explained by the model |
 
-### Değerlendirme
+### Evaluation
 
-Random Forest modeli RMSE ve R² metriklerinde daha iyi sonuç vermiştir.
+Random Forest produced better results on RMSE and R².
 
-Ancak dört haftalık hareketli ortalama yöntemi, MAE metriğinde daha düşük tahmin hatası göstermiştir.
+The four-week moving average produced a lower forecast error on MAE.
 
-Stok planlamasında ortalama mutlak tahmin hatası önceliklendirildiği için mevcut uygulamada dört haftalık hareketli ortalama esas alınmaktadır.
+Because mean absolute error is the priority for inventory planning, the current application uses the four-week moving average as the primary forecast.
 
-Random Forest tahmini alternatif bir tahmin yöntemi olarak kullanıcıya sunulmaktadır.
+The Random Forest forecast is presented to the user as an alternative method.
 
-Her iki yöntemin de R² değerlerinin düşük olması, satış miktarlarındaki değişkenliğin tahmin edilmesinde sınırlılıklar bulunduğunu göstermektedir.
+The low R² of both methods shows that variability in sales quantities limits how much of the series either method can explain.
 
 ---
 
-## 📦 Stok Planlama Algoritması
+## 📦 Inventory Planning Algorithm
 
-Uygulama, tahmin edilen satış miktarı ve kullanıcının belirlediği güvenlik stoku oranına göre sipariş ihtiyacını hesaplamaktadır.
+The application calculates the order requirement from the forecast sales quantity and the safety-stock rate set by the user.
 
-### 1. Güvenlik Stoku
-
-```text
-Güvenlik Stoku = Beklenen Satış × Güvenlik Oranı / 100
-```
-
-Sonuç bir üst tam sayıya yuvarlanır.
-
-### 2. Hedef Stok
+### 1. Safety Stock
 
 ```text
-Hedef Stok = Beklenen Satış + Güvenlik Stoku
+Safety Stock = Expected Sales × Safety Stock Rate / 100
 ```
 
-### 3. Önerilen Sipariş
+The result is rounded up to the next whole number.
+
+### 2. Target Stock
 
 ```text
-Önerilen Sipariş = max(0, Hedef Stok - Mevcut Stok)
+Target Stock = Expected Sales + Safety Stock
 ```
 
-### Örnek Uygulama Sonucu
+### 3. Recommended Order
 
-**Tahmin haftası:** 11.12.2011
+```text
+Recommended Order = max(0, Target Stock - Current Stock)
+```
 
-| Parametre | Sonuç |
+### Example Result
+
+**Forecast week:** 11 December 2011
+
+| Parameter | Result |
 |---|---:|
-| Ürün kodu | 84987 |
-| Random Forest tahmini | 68 adet |
-| 4 haftalık ortalama tahmini | 90 adet |
-| Beklenen satış | 90 adet |
-| Mevcut stok | 50 adet |
-| Güvenlik stoku oranı | %20 |
-| Güvenlik stoku | 18 adet |
-| Hedef stok | 108 adet |
-| Önerilen sipariş | **58 adet** |
+| Product code | 84987 |
+| Random Forest forecast | 68 units |
+| 4-week average forecast | 90 units |
+| Expected sales | 90 units |
+| Current stock | 50 units |
+| Safety-stock rate | 20% |
+| Safety stock | 18 units |
+| Target stock | 108 units |
+| Recommended order | **58 units** |
 
 ---
 
-## 🔄 Proje İş Akışı
+## 🔄 Project Workflow
 
 ```mermaid
 flowchart TD
-    A[Online Retail II Veri Seti] --> B[Veri Temizleme]
-    B --> C[Haftalık Satış Analizi]
+    A[Online Retail II Dataset] --> B[Data Cleaning]
+    B --> C[Weekly Sales Analysis]
     C --> D[Feature Engineering]
-    D --> E[Model Eğitimi]
-    E --> F[Model Değerlendirme]
-    F --> G[Satış Tahmini]
-    G --> H[Stok Planlama]
+    D --> E[Model Training]
+    E --> F[Model Evaluation]
+    F --> G[Sales Forecast]
+    G --> H[Inventory Planning]
     H --> I[Streamlit Dashboard]
 ```
 
 ---
 
-## 📁 Proje Dosya Yapısı
+## 📁 Project Structure
 
 ```text
 SmartStock-AI/
@@ -355,29 +355,29 @@ SmartStock-AI/
 └── README.md
 ```
 
-### Dosya Açıklamaları
+### File Descriptions
 
-| Dosya | Görevi |
+| File | Role |
 |---|---|
-| `inspect_data.py` | Ham veri setinin incelenmesi |
-| `analyze_data.py` | Veri analizi ve veri kalitesi kontrolü |
-| `select_product.py` | Analiz edilecek ürünün seçilmesi |
-| `product_analysis.py` | Ürün bazlı satış analizi |
-| `analyze_weekly_sales.py` | Haftalık satış ve uç değer analizi |
-| `prepare_model_data.py` | Model verisinin hazırlanması |
-| `train_model.py` | Model geliştirme çalışmaları |
-| `train_random_forest.py` | Random Forest model eğitimi |
-| `evaluate_models.py` | Tahmin yöntemlerinin değerlendirilmesi |
-| `final_model.py` | Nihai tahmin ve stok planlama işlemleri |
-| `app.py` | Streamlit kullanıcı arayüzü |
-| `requirements.txt` | Proje bağımlılıkları |
-| `data/warehouse_demand_weekly.csv` | Eğitim amaçlı sentetik veri; gerçek işletme verisi içermez |
+| `inspect_data.py` | Inspection of the raw dataset |
+| `analyze_data.py` | Data analysis and data-quality checks |
+| `select_product.py` | Selection of the product to analyze |
+| `product_analysis.py` | Product-level sales analysis |
+| `analyze_weekly_sales.py` | Weekly sales and outlier analysis |
+| `prepare_model_data.py` | Preparation of the model dataset |
+| `train_model.py` | Model development work |
+| `train_random_forest.py` | Random Forest model training |
+| `evaluate_models.py` | Evaluation of the forecasting methods |
+| `final_model.py` | Final forecast and inventory planning |
+| `app.py` | Streamlit user interface |
+| `requirements.txt` | Project dependencies |
+| `data/warehouse_demand_weekly.csv` | Synthetic data for educational use; it does not contain real business data |
 
 ---
 
-## ⚙️ Kurulum ve Çalıştırma
+## ⚙️ Installation and Usage
 
-### 1. Sanal Ortam Oluşturma
+### 1. Create a Virtual Environment
 
 ```bash
 python3 -m venv .venv
@@ -395,80 +395,82 @@ source .venv/bin/activate
 .venv\Scripts\activate
 ```
 
-### 2. Gerekli Kütüphaneleri Yükleme
+### 2. Install Dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3. Veri Setini Hazırlama
+### 3. Prepare the Dataset
 
-Online Retail II veri setini indirerek `data` klasörüne `online_retail_II.xlsx` adıyla ekleyin.
+Download the Online Retail II dataset and place it in the `data` folder as `online_retail_II.xlsx`.
 
 ```bash
 python prepare_model_data.py
 ```
 
-### 4. Modeli Eğitme
+### 4. Train the Model
 
 ```bash
 python final_model.py
 ```
 
-### 5. Uygulamayı Başlatma
+### 5. Run the Application
 
 ```bash
 python -m streamlit run app.py
 ```
 
-Uygulama tarayıcı üzerinden kullanılabilir.
+The application is available in the browser.
 
 ---
 
-## 🧪 Fonksiyon Testleri
+## 🧪 Function Tests
 
-| Test Senaryosu | Mevcut Stok | Güvenlik Oranı | Sipariş Önerisi |
+| Test Scenario | Current Stock | Safety-Stock Rate | Order Recommendation |
 |---|---:|---:|---:|
-| Normal stok senaryosu | 50 | %20 | 58 adet |
-| Hedefe yakın stok | 100 | %20 | 8 adet |
-| Yeterli stok | 150 | %20 | 0 adet |
-| Artırılmış güvenlik oranı | 50 | %30 | 67 adet |
+| Normal stock | 50 | 20% | 58 units |
+| Stock near the target | 100 | 20% | 8 units |
+| Sufficient stock | 150 | 20% | 0 units |
+| Higher safety-stock rate | 50 | 30% | 67 units |
 
-Stok miktarı ve güvenlik oranı değiştirildiğinde sipariş önerisi dinamik olarak güncellenmektedir.
-
----
-
-## ⚠️ Projenin Sınırlamaları
-
-- Model tek bir ürün üzerinden geliştirilmiştir.
-- Tahminler geçmiş satış verilerine dayanmaktadır.
-- Kampanya, tedarik süresi ve dış talep faktörleri modele dahil edilmemiştir.
-- Performans değerlendirmesi 20 haftalık test dönemi üzerinden gerçekleştirilmiştir.
-- Güvenlik stoku kullanıcı tarafından belirlenen sabit bir yüzdeye göre hesaplanmaktadır.
-- Tahminler güncel satışları değil, tarihsel veri setinin devamındaki haftayı temsil etmektedir.
-- Uygulama eğitim amaçlı bir karar destek prototipidir.
+The order recommendation updates when the stock quantity and the safety-stock rate change.
 
 ---
 
-## 🚀 Gelecekteki Geliştirmeler
+## ⚠️ Limitations
 
-- [ ] Çoklu ürün desteği
-- [ ] Ürün bazlı dinamik tahmin modelleri
-- [ ] Tedarik süresine dayalı stok planlama
-- [ ] ERP sistemleri ile entegrasyon
-- [ ] Satın alma siparişi oluşturma
-- [ ] Gerçek zamanlı veri entegrasyonu
-- [ ] Gelişmiş talep tahmin algoritmaları
+- The model was developed for a single product.
+- Forecasts are based on historical sales data.
+- Campaigns, lead time, and external demand factors are not included in the model.
+- Performance was evaluated on a 20-week test period.
+- Safety stock is calculated from a fixed percentage set by the user.
+- Forecasts represent the next week in the historical dataset, not current sales.
+- The application is an educational decision-support prototype.
 
 ---
 
-## 👩‍💻 Geliştirici
+## 🚀 Future Work
+
+- [ ] Support for multiple products
+- [ ] Product-specific forecasting models
+- [ ] Inventory planning based on lead time
+- [ ] Integration with ERP systems
+- [ ] Creation of purchase orders
+- [ ] Real-time data integration
+- [ ] More advanced demand-forecasting algorithms
+
+---
+
+## 👩‍💻 Developer
 
 **Kevser Ünaldı**
 
 Software Engineer
 
-**İlgi Alanları**
+Fırat University — Faculty of Technology
+
+**Interests**
 
 - Artificial Intelligence
 - Machine Learning
@@ -481,11 +483,11 @@ Software Engineer
 
 ---
 
-## 🎓 Eğitim
+## 🎓 Training
 
-**TNC — Python ve Yapay Zeka Eğitimi**
+**TNC — Python and Artificial Intelligence Training**
 
-Uçtan Uca Yapay Zeka Projesi: Veriden Tahmine
+End-to-End Artificial Intelligence Project: From Data to Prediction
 
 ---
 
@@ -495,4 +497,4 @@ Uçtan Uca Yapay Zeka Projesi: Veriden Tahmine
 
 <p align="center">
   AI-Powered Sales Forecasting & Inventory Management System
-</p> 
+</p>
