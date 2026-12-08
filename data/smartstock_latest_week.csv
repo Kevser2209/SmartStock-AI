@@ -1,0 +1,2 @@
+week,quantity,lag_1,lag_2,lag_4,rolling_mean_4,target_next_week
+2011-12-04,54,54,55.0,209.0,90.0,
