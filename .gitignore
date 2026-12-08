@@ -28,6 +28,8 @@ __pycache__/
 
 # Raw dataset
 data/online_retail_II.xlsx
+data/*.xlsx
+data/*.xls
 
 # Temporary and log files
 *.log

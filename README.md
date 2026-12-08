@@ -141,9 +141,23 @@ Projede UCI Machine Learning Repository tarafından sunulan Online Retail II ver
 | Analiz edilen ürün kodu | 84987 |
 | Tahmin sıklığı | Haftalık |
 
-**Veri seti bağlantısı:**
+### License and Citation
 
-[Online Retail II – UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii)
+| | |
+|---|---|
+| Dataset | Online Retail II |
+| Creator | Daqing Chen |
+| License | [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/) |
+| Source | [UCI Machine Learning Repository](https://archive.ics.uci.edu/dataset/502/online+retail+ii) |
+| DOI | [10.24432/C5CG6D](https://doi.org/10.24432/C5CG6D) |
+
+**Official citation**
+
+Chen, D. (2012). Online Retail II [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5CG6D
+
+This license applies to the Online Retail II dataset. It is not a license for the SmartStock AI source code.
+
+Ham `data/online_retail_II.xlsx` dosyası bu repository içinde yer almaz. Paylaşılan `data/smartstock_model_data.csv` ve `data/smartstock_latest_week.csv` dosyaları, ürün kodu 84987 için filtreleme, haftalık toplulaştırma ve feature engineering sonrasında üretilmiştir. Temizlik adımları aşağıda, özellik tanımları Feature Engineering bölümündedir.
 
 ### Veri Temizleme
 
@@ -309,7 +323,8 @@ SmartStock-AI/
 ├── data/
 │   ├── online_retail_II.xlsx
 │   ├── smartstock_model_data.csv
-│   └── smartstock_latest_week.csv
+│   ├── smartstock_latest_week.csv
+│   └── warehouse_demand_weekly.csv
 │
 ├── models/
 │   └── smartstock_random_forest.pkl
@@ -356,6 +371,7 @@ SmartStock-AI/
 | `final_model.py` | Nihai tahmin ve stok planlama işlemleri |
 | `app.py` | Streamlit kullanıcı arayüzü |
 | `requirements.txt` | Proje bağımlılıkları |
+| `data/warehouse_demand_weekly.csv` | Eğitim amaçlı sentetik veri; gerçek işletme verisi içermez |
 
 ---
 
